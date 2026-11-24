@@ -7,7 +7,7 @@ Untuk setiap pelanggan, SETIA menjawab: **tipe apa** (K-Means), **strategi apa**
 | Folder | Isi |
 |---|---|
 | `ml-service/` | FastAPI + model dari notebook (`models/20261113-134426`). Satu-satunya tempat logika ML. |
-| `web-src/` | Kode Laravel 13 SETIA; `pasang-web` membuat `web/` dan menyalin kode ini ke sana. |
+| `web/` | Kode Laravel 13 SETIA. |
 | `data/` | Taruh `01_transaksi_clean.csv` dari Drive di sini. |
 
 ## Mulai cepat
@@ -18,7 +18,6 @@ pip install -r requirements.txt && cp .env.example .env               # sesuaika
 cd ..
 
 # 2. Web (sekali)
-./pasang-web.sh                       # Windows: pasang-web.bat — butuh PHP 8.3+ & Composer
 cd web && php artisan migrate --seed
 php artisan setia:import ../data/01_transaksi_clean.csv
 cd ..
@@ -30,7 +29,6 @@ cd web && php artisan setia:sync && php artisan setia:score-all && php artisan s
 Buka http://127.0.0.1:8000 · login `demo@setia.test` / `setia2026`.
 
 ## Dokumen
-- `PANDUAN_DEMO.md` — instalasi lengkap, skenario demo 10 menit, checklist H-1, jawaban pertanyaan dosen
 - `CLAUDE.md` — aturan kode & arsitektur (baca §12 untuk status pengujian)
 - `DESIGN_SYSTEM.md` — warna, Poppins, komponen, larangan "AI slop"
 - `DATABASE_SCHEMA.md` — tabel, kepemilikan, seed aturan matriks & prioritas
