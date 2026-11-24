@@ -1,0 +1,33 @@
+/* Token desain SETIA — salinan DESIGN_SYSTEM.md §10. Ubah di dokumen dulu, baru di sini. */
+@font-face{font-family:"Poppins";src:url("/fonts/poppins-400.woff2") format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Poppins";src:url("/fonts/poppins-500.woff2") format("woff2");font-weight:500;font-display:swap}
+@font-face{font-family:"Poppins";src:url("/fonts/poppins-600.woff2") format("woff2");font-weight:600;font-display:swap}
+
+:root{
+  /* primary */
+  --blue-50:#EEF3FD;--blue-100:#DCE6FB;--blue-200:#B9CDF6;--blue-300:#8BABEE;--blue-400:#5A84E2;
+  --blue-500:#3565D4;--blue-600:#2350BD;--blue-700:#1C409A;--blue-800:#18357C;--blue-900:#142B61;
+  /* netral */
+  --ink-900:#141A26;--ink-700:#3A4354;--ink-500:#667085;--ink-300:#C5CBD5;--ink-200:#DDE1E8;--ink-100:#ECEEF2;
+  --canvas:#F6F7F9;--surface:#FFFFFF;
+  /* urgensi */
+  --krit-fg:#A3180F;--krit-bg:#FDE8E6;--tinggi-fg:#A54400;--tinggi-bg:#FEEEDC;
+  --sedang-fg:#715400;--sedang-bg:#FBF3D2;--rutin-fg:#475467;--rutin-bg:#ECEEF2;
+  --rendah-fg:#17663F;--rendah-bg:#E3F3EA;
+  /* segmen */
+  --seg-loyal:#2350BD;--seg-potensial:#7FA0E8;--seg-baru:#0E7C86;--seg-berisiko:#C26A12;--seg-hilang:#98A2B3;
+  /* matriks RFM */
+  --rfm-keep-bg:#2350BD;--rfm-keep-fg:#FFFFFF;--rfm-grow-bg:#DCE6FB;--rfm-grow-fg:#142B61;
+  --rfm-remind-bg:#FBF0D2;--rfm-remind-fg:#5C4300;--rfm-save-bg:#F7D9D3;--rfm-save-fg:#7A1A10;
+  --rfm-sleep-bg:#E4E7EC;--rfm-sleep-fg:#3A4354;
+  /* tipografi */
+  --font:"Poppins",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --fs-display:32px;--fs-h1:24px;--fs-h2:18px;--fs-body:14px;--fs-label:13px;--fs-caption:12px;
+  /* ruang & bentuk */
+  --space-1:4px;--space-2:8px;--space-3:12px;--space-4:16px;--space-5:24px;--space-6:32px;--space-7:48px;--space-8:64px;
+  --r-sm:4px;--r-md:8px;--line:1px solid var(--ink-200);
+  --shadow-float:0 8px 24px rgba(20,26,38,.12);
+  --sidebar-w:232px;--content-max:1280px;--row-h:44px;--control-h:36px;
+}
+html{font-family:var(--font);font-size:var(--fs-body);color:var(--ink-700);background:var(--canvas)}
+.num{font-variant-numeric:tabular-nums;text-align:right}

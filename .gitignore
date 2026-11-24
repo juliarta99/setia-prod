@@ -1,0 +1,13 @@
+data/*.csv
+ml-service/.venv/
+ml-service/.env
+**/__pycache__/
+.pytest_cache/
+web/
+/tools
+/web-service
+CLAUDE.md
+pasang-web.sh
+pasang-web.bat
+jalankan-windows.bat
+jalankan.sh
