@@ -3,7 +3,7 @@ ml-service/.venv/
 ml-service/.env
 **/__pycache__/
 .pytest_cache/
-web/
+/web-src
 /tools
 /web-service
 CLAUDE.md
