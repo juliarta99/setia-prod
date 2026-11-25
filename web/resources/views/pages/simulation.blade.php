@@ -4,7 +4,7 @@
 @section('content')
 <div class="page-head">
     <div><h1>Simulasi keputusan</h1>
-        <p class="lead">Ubah perilaku pelanggan, lihat keempat lapisan keputusan berubah. Preset A–H sama dengan studi kasus di notebook §6.3. Simulasi tidak mengubah database.</p></div>
+        <p class="lead">Ubah perilaku pelanggan, lihat keempat lapisan keputusan berubah. Preset A–H sama dengan studi kasus di notebook bagian 6.3. Simulasi tidak mengubah database.</p></div>
 </div>
 <div class="panel">
     <div class="panel-head"><h2>Preset kasus</h2></div>
@@ -43,7 +43,7 @@
             <div class="panel"><div class="panel-body"><dl class="dl">
                 <dt>CustomerAge</dt><dd>{{ Setia::num($r['features']['customer_age']) }} hari</dd>
                 <dt>RecencyRatio</dt><dd>{{ Setia::num($r['features']['recency_ratio'], 2) }}×</dd>
-                <dt>Kerugian yang diharapkan</dt><dd>{{ Setia::money($r['priority']['expected_loss']) }}</dd>
+                <dt>Expected loss</dt><dd>{{ Setia::money($r['priority']['expected_loss']) }}</dd>
             </dl></div></div>
         @elseif ($result && !empty($result['error']))
             <div class="alert alert-error">Input ditolak ML service. Periksa kembali angka yang dimasukkan.</div>

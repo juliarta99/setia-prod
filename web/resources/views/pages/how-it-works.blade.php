@@ -25,7 +25,7 @@
             <p><b class="strong">Segmen menggambarkan riwayat.</b> Pelanggan yang 20 kali belanja tetap LOYAL walau sudah lama diam.</p>
             <p><b class="strong">Model churn membaca perubahan.</b> <code>RecencyRatio</code> membandingkan lama diam dengan ritme belanja biasanya: 60 hari diam itu wajar bagi yang belanja tiap 90 hari, tetapi mengkhawatirkan bagi yang biasanya belanja tiap 10 hari.</p>
             <p><b class="strong">Urgensi menggabungkan nilai dan risiko.</b> Pelanggan HILANG bernilai kecil berisiko tinggi, tetapi mengejarnya secara personal tidak sebanding; cukup kampanye otomatis.</p>
-            <p class="caption">Di data historis (notebook §6.2): LOYAL berisiko RENDAH churn aktual ± 13 %, berisiko SEDANG ± 42 %, berisiko TINGGI hampir semuanya pergi.</p>
+            <p class="caption">Di data historis (notebook bagian 6.2): LOYAL berisiko RENDAH churn aktual ± 13 %, berisiko SEDANG ± 42 %, berisiko TINGGI hampir semuanya pergi.</p>
         </div>
     </div>
     <div class="panel">

@@ -28,6 +28,9 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="csrf-token" content="{{ csrf_token() }}">
     <title>@yield('title', 'Ringkasan') · SETIA</title>
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+    <link rel="alternate icon" href="/favicon.ico">
+    <link rel="apple-touch-icon" href="/img/logo-mark-180.png">
     <link rel="preload" href="/fonts/poppins-500.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="/css/tokens.css?v=1">
     <link rel="stylesheet" href="/css/app.css?v={{ filemtime(public_path('css/app.css')) }}">
@@ -35,7 +38,7 @@
 <body>
 <div class="shell">
     <aside class="sidebar">
-        <div class="brand"><b>SETIA</b><span>Prioritisasi retensi pelanggan</span></div>
+        <a class="brand" href="{{ route('ringkasan') }}"><img src="/img/logo-mark-putih.svg" width="32" height="32" alt=""><span class="brand-text"><b>SETIA</b></span></a>
         @foreach ($nav as $section => $items)
             <div class="nav-section">{{ $section }}</div>
             <nav class="nav">

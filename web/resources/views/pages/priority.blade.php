@@ -5,7 +5,7 @@
 <div class="page-head">
     <div>
         <h1>Prioritas penanganan</h1>
-        <p class="lead">Kerjakan dari atas: urutan pertama urgensi, lalu <b>kerugian yang diharapkan</b> (peluang churn × total belanja). Pelanggan yang sudah dicatat tindakannya keluar dari antrean terbuka.</p>
+        <p class="lead">Kerjakan dari atas: urutan pertama urgensi, lalu <b>expected loss</b> (peluang churn × total belanja). Pelanggan yang sudah dicatat tindakannya keluar dari antrean terbuka.</p>
     </div>
 </div>
 

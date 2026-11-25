@@ -46,7 +46,7 @@
                 <dt>Davies-Bouldin</dt><dd>{{ Setia::num($m['segment']['metrics']['davies_bouldin'] ?? null, 3) }}</dd>
                 <dt>Cluster terkecil</dt><dd>{{ Setia::pct($m['segment']['metrics']['min_cluster_share'] ?? null, 1) }}</dd>
             </dl>
-            <p class="caption" style="margin-top:12px">k = 5 dipilih karena k = 3 mencampur pelanggan LOYAL (churn aktual ± 16 %) dengan pelanggan yang mulai menjauh (± 44 %); lihat notebook §3.4.</p>
+            <p class="caption" style="margin-top:12px">k = 5 dipilih karena k = 3 mencampur pelanggan LOYAL (churn aktual ± 16 %) dengan pelanggan yang mulai menjauh (± 44 %); lihat notebook bagian 3.4.</p>
             <span class="label" style="display:block;margin-top:16px">Pilihan min_support (uji temporal Hit@5)</span>
             <table class="table compact"><thead><tr><th class="num">Support</th><th class="num">Rule</th><th class="num">Produk pemicu</th><th class="num">Hit@5</th></tr></thead>
                 <tbody>@foreach (($m['rules']['evaluation']['support_comparison'] ?? []) as $c)

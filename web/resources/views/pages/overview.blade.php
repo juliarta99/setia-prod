@@ -21,7 +21,7 @@
     <div class="kpi"><span class="label">Pelanggan dianalisis</span><div class="v">{{ Setia::num($kpi['total']) }}</div><span class="caption">dihitung {{ Setia::date($lastScore, 'd M Y H:i') }}</span></div>
     <div class="kpi"><span class="label">Urgensi KRITIS</span><a class="v krit" href="{{ route('prioritas.index', ['urgensi' => 'KRITIS']) }}">{{ Setia::num($kpi['kritis']) }}</a><span class="caption">nilai tinggi × risiko tinggi · ≤ 7 hari</span></div>
     <div class="kpi"><span class="label">Urgensi TINGGI</span><a class="v" href="{{ route('prioritas.index', ['urgensi' => 'TINGGI']) }}">{{ Setia::num($kpi['tinggi']) }}</a><span class="caption">≤ 14 hari, kampanye terpersonalisasi</span></div>
-    <div class="kpi"><span class="label">Kerugian yang diharapkan</span><div class="v">{{ Setia::money($kpi['loss']) }}</div><span class="caption">Σ peluang churn × total belanja (KRITIS + TINGGI)</span></div>
+    <div class="kpi"><span class="label">Expected loss</span><div class="v">{{ Setia::money($kpi['loss']) }}</div><span class="caption">Σ peluang churn × total belanja (KRITIS + TINGGI)</span></div>
 </div>
 
 <div class="section panel">

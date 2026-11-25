@@ -19,7 +19,7 @@
         <span class="a">@include('partials.badge-urgency', ['u' => $p->urgency])</span>
         <span class="d">{{ $sla ?? '' }}</span>
         <span class="d">Risiko churn @include('partials.badge-risk', ['level' => $p->risk_level, 'p' => $p->churn_probability])</span>
-        <span class="d">{{ Setia::valueLabel($p->value_tier) }} · kerugian yang diharapkan {{ Setia::money($p->expected_loss) }}</span>
+        <span class="d">{{ Setia::valueLabel($p->value_tier) }} · expected loss {{ Setia::money($p->expected_loss) }}</span>
         <span class="src">Random Forest (churn 90 hari) × nilai FM</span>
     </div>
     <div class="col">

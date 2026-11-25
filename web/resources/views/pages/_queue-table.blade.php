@@ -5,7 +5,7 @@
     <thead><tr>
         <th>Pelanggan</th><th>Urgensi</th><th>Risiko churn</th><th>Segmen</th><th>Sel matriks</th>
         @if (empty($compact))<th class="num">Terakhir belanja</th><th class="num">Total belanja</th>@endif
-        <th class="num">Kerugian diharapkan</th>
+        <th class="num">Expected loss</th>
     </tr></thead>
     <tbody>
     @foreach ($rows as $r)

@@ -9,7 +9,7 @@ use Illuminate\Support\Facades\DB;
 /** Query yang dipakai beberapa halaman (DATABASE_SCHEMA.md §8). */
 class Queries
 {
-    /** Antrean prioritas: urgensi KRITIS/TINGGI yang belum ditindaklanjuti, urut urgensi lalu kerugian yang diharapkan. */
+    /** Antrean prioritas: urgensi KRITIS/TINGGI yang belum ditindaklanjuti, urut urgensi lalu expected loss. */
     public static function queue(bool $onlyOpen = true, array $urgencies = ['KRITIS', 'TINGGI']): Builder
     {
         $q = self::profiles()->whereIn('customer_ml_profiles.urgency', $urgencies);

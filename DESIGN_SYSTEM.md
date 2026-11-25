@@ -246,7 +246,7 @@ Kanan atas: "Tanggal acuan 10 Des 2011" · titik hijau/merah + "Model 20261124-0
 | Halaman | Kalimat pembuka (dinamis) | Isi utama |
 |---|---|---|
 | Ringkasan | "**{n} pelanggan KRITIS** dan {m} TINGGI perlu ditangani. Nilai yang terancam £ {x}." | strip KPI · 10 antrean teratas · matriks RFM mini · segmen (porsi pelanggan vs pendapatan) |
-| Prioritas | "Urutkan kerja dari atas: urgensi, lalu kerugian yang diharapkan." | matriks prioritas 3×3 · tabel antrean + filter · aksi "Tandai dihubungi" |
+| Prioritas | "Urutkan kerja dari atas: urgensi, lalu expected loss." | matriks prioritas 3×3 · tabel antrean + filter · aksi "Tandai dihubungi" |
 | Pelanggan (detail) | ID, negara, "pelanggan sejak …" | panel keputusan · kenapa · matriks kecil · riwayat probabilitas · invoice · rekomendasi · log tindakan |
 | Matriks RFM | "Strategi ditentukan oleh posisi skor R dan FM." | grid 5×5 · tabel strategi + sumber · churn aktual per sel (validasi) |
 | Segmen | "5 segmen; LOYAL {a} % pelanggan menyumbang {b} % pendapatan." | profil median · porsi pelanggan vs pendapatan · sebaran segmen ke sel matriks |
@@ -271,7 +271,7 @@ Struktur setiap halaman: **judul (h1) → kalimat pembuka → konten utama → c
 | "Lihat Insight" | "Lihat pelanggan di sel ini" |
 | "Rekomendasi AI" | "Sering dibeli bersama" |
 
-Istilah baku: *pelanggan*, *invoice*, *segmen*, *sel matriks*, *risiko churn*, *urgensi*, *strategi*, *kerugian yang diharapkan*, *tanggal acuan*. Jangan mencampur "customer"/"pelanggan" di UI.
+Istilah baku: *pelanggan*, *invoice*, *segmen*, *sel matriks*, *risiko churn*, *urgensi*, *strategi*, *expected loss*, *tanggal acuan*. Jangan mencampur "customer"/"pelanggan" di UI.
 
 ---
 

@@ -55,7 +55,7 @@
             </tr>
         @endforeach</tbody>
     </table></div>
-    <div class="panel-foot caption">Sel <i>New Customers</i> tidak diberi strategi di jurnal, sehingga memakai strategi sel tetangganya (<i>Promising</i>). Validasi di notebook §5.3: churn aktual Champions ± 17 % sampai Hibernating ± 84 %.</div>
+    <div class="panel-foot caption">Sel <i>New Customers</i> tidak diberi strategi di jurnal, sehingga memakai strategi sel tetangganya (<i>Promising</i>). Validasi di notebook bagian 5.3: churn aktual Champions ± 17 % sampai Hibernating ± 84 %.</div>
 </div>
 
 @if ($rows)
