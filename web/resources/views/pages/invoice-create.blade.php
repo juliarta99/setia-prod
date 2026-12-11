@@ -30,7 +30,10 @@
         </div>
 
         <div class="panel">
-            <div class="panel-head"><h2>Produk</h2><span class="caption">batas jumlah {{ Setia::num($cap['Quantity']) }} & harga {{ Setia::money($cap['Price'], 2) }} per baris (capping data training)</span></div>
+            <div class="panel-head">
+                <h2>Produk</h2>
+                {{-- <span class="caption">batas jumlah {{ Setia::num($cap['Quantity']) }} & harga {{ Setia::money($cap['Price'], 2) }} per baris (capping data training)</span> --}}
+            </div>
             <div class="panel-body">
                 <div class="field ac">
                     <label for="prod">Tambah produk</label>

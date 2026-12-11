@@ -58,6 +58,21 @@ class Queries
         return $out;
     }
 
+    /** Produk yang paling sering dibeli pelanggan (invoice tidak batal): urut jumlah invoice, lalu kuantitas. */
+    public static function topProducts(int $customerId, int $limit = 10)
+    {
+        return DB::table('invoice_items')->join('invoices', 'invoices.id', '=', 'invoice_items.invoice_id')
+            ->where('invoices.customer_id', $customerId)->where('invoices.is_cancelled', false)
+            ->groupBy('invoice_items.description')
+            ->select('invoice_items.description',
+                DB::raw('count(distinct invoice_items.invoice_id) as invoice_count'),
+                DB::raw('sum(invoice_items.quantity) as quantity'),
+                DB::raw('sum(invoice_items.line_total) as total'),
+                DB::raw('max(invoices.invoice_date) as last_at'))
+            ->orderByDesc('invoice_count')->orderByDesc('quantity')
+            ->limit($limit)->get();
+    }
+
     public static function slaLabels(): array
     {
         return DB::table('ml_priority_rules')->pluck('sla_label', 'urgency')->all();

@@ -64,6 +64,7 @@ class CustomerController extends Controller
         return view('pages.customer', [
             'customer' => $customer, 'p' => $p, 'logs' => $logs, 'prev' => $prev, 'invoices' => $invoices,
             'recs' => $recs->forItems($recent, 5), 'recent' => $recent,
+            'topProducts' => Queries::topProducts($customer->id, 10),
             'actions' => RetentionAction::with('user')->where('customer_id', $customer->id)->latest()->get(),
             'sla' => Queries::slaLabels(), 'rfmNames' => MlRfmSegment::pluck('name_id', 'code'),
         ]);

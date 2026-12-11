@@ -38,6 +38,46 @@
         </div></div>
     </div>
 
+    @php $recentSet = array_flip($recent); @endphp
+    <div class="grid g-2 section">
+        <div class="panel">
+            <div class="panel-head"><h2>Produk yang paling sering ia beli</h2><span class="caption">{{ $topProducts->count() }} teratas dari {{ Setia::num($p->unique_products) }} produk</span></div>
+            @if ($topProducts->isNotEmpty())
+                <table class="table compact">
+                    <thead><tr><th>Produk</th><th class="num">Invoice</th><th class="num">Kuantitas</th><th class="num">Total</th></tr></thead>
+                    <tbody>@foreach ($topProducts as $tp)
+                        <tr><td>{{ ucfirst(strtolower($tp->description)) }} 
+                            {{-- @if (isset($recentSet[$tp->description]))<span class="badge badge-info">dasar rekomendasi</span>@endif --}}
+                                <br><span class="caption">terakhir {{ Setia::date($tp->last_at) }}</span></td>
+                            <td class="num">{{ Setia::num($tp->invoice_count) }}</td>
+                            <td class="num">{{ Setia::num($tp->quantity) }}</td>
+                            <td class="num">{{ Setia::money($tp->total) }}</td></tr>
+                    @endforeach</tbody>
+                </table>
+                {{-- <div class="panel-foot caption">“Dasar rekomendasi” = termasuk 10 produk terakhir yang ia beli, yaitu keranjang yang dicocokkan ke association rules.</div> --}}
+            @else
+                <div class="empty"><b>Belum ada pembelian yang valid.</b>Semua invoice pelanggan ini batal.</div>
+            @endif
+        </div>
+        <div class="panel">
+            <div class="panel-head"><h2>Rekomendasi dan rule pemicunya</h2>@if (($recs['source'] ?? '') === 'db')<span class="badge badge-none">cadangan DB (ML service offline)</span>@endif</div>
+            @if (! empty($recs['items']))
+                <table class="table compact">
+                    <thead><tr><th>Produk ditawarkan</th><th>Karena membeli</th><th class="num">Confidence</th><th class="num">Lift</th></tr></thead>
+                    <tbody>@foreach ($recs['items'] as $r)
+                        <tr><td class="strong">{{ ucfirst(strtolower($r['product'])) }}</td>
+                            <td>@if ($r['source'] === 'association_rule'){{ implode(' + ', array_map(fn ($a) => ucfirst(strtolower($a)), $r['because_of'])) }}@else<span class="muted">produk terlaris (tidak ada rule yang cocok)</span>@endif</td>
+                            <td class="num">{{ $r['confidence'] !== null ? Setia::pct($r['confidence']) : '–' }}</td>
+                            <td class="num">{{ $r['lift'] !== null ? Setia::num($r['lift'], 1).'×' : '–' }}</td></tr>
+                    @endforeach</tbody>
+                </table>
+                <div class="panel-foot caption">Bandingkan dengan produk di kiri: rekomendasi yang cocok biasanya sejenis atau pelengkap produk yang sering ia beli.</div>
+            @else
+                <div class="empty"><b>Belum ada rekomendasi.</b>Tidak ada produk terakhir untuk dicocokkan ke association rules.</div>
+            @endif
+        </div>
+    </div>
+
     <div class="grid g-2 section">
         <div class="panel">
             <div class="panel-head"><h2>Profil perilaku</h2><span class="caption">tanggal acuan {{ Setia::date($p->reference_date) }}</span></div>
